@@ -32,7 +32,7 @@ android {
 
     defaultConfig {
         applicationId = "com.eynnzerr.telemetrycleaner"
-        minSdk = 29
+        minSdk = 28
         targetSdk = 37
         versionCode = 9
         versionName = "1.6"
